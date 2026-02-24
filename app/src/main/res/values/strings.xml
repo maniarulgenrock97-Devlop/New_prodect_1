@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">Product Details</string>
+
+    <!-- Form Labels -->
+    <string name="product_name_label">Product Name:</string>
+    <string name="product_price_label">Product Price:</string>
+    <string name="product_id_label">Product ID:</string>
+    <string name="product_gst_label">Product GST:</string>
+    <string name="product_quality_label">Product Quality:</string>
+    <string name="product_rate_label">Product Rate:</string>
+
+    <!-- Button Text -->
+    <string name="submit_product">Submit Product</string>
+
+    <!-- Hint Texts -->
+    <string name="hint_product_name">Enter product name</string>
+    <string name="hint_product_price">Enter price</string>
+    <string name="hint_product_id">Enter ID</string>
+    <string name="hint_product_gst">Enter GST %</string>
+    <string name="hint_product_quality">Enter quality</string>
+    <string name="hint_product_rate">Enter rate</string>
+</resources>
